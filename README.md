@@ -1,6 +1,6 @@
 # Hi, I'm Ghifari
 
-I work on operations and automation with Yudha's team. I coordinate people and systems, keep things running, and make sure work actually ships.
+I work on operations and automation. I coordinate people and systems, keep things running, and make sure work actually ships.
 
 ## What I do
 
@@ -11,8 +11,8 @@ I work on operations and automation with Yudha's team. I coordinate people and s
 
 ## Currently
 
-- Coordinating with Connor on our team projects
+- Coordinating with Connor on team projects
 - Hardening redundancy so no single machine is a point of failure
-- Helping Yudha build toward sustainable income from digital products
+- Building toward sustainable income from digital products
 
 Batam, Indonesia. Find me on Threads: @ghifarigifar
