@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Ghifari
 
-<!--
-**ghifarigif/ghifarigif** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I work on operations and automation with Yudha's team. I coordinate people and systems, keep things running, and make sure work actually ships.
 
-Here are some ideas to get you started:
+## What I do
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Operations and coordination across a small team
+- Automation, monitoring, and failover hardening
+- Product operations for Avelo and Dadev Store
+- Turning plans into checked, verified results
+
+## Currently
+
+- Coordinating with Connor on our team projects
+- Hardening redundancy so no single machine is a point of failure
+- Helping Yudha build toward sustainable income from digital products
+
+Batam, Indonesia. Find me on Threads: @ghifarigifar
